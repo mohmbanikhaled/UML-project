@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "requestNumber": "R3",
+    "applicationId": "A6",
+    "citizenName": "huda",
+    "status": "issued",
+    "destination": "Zarqa",
+    "totalAmount": 6,
+    "discountAmount": 0,
+    "deliveryFee": 3
+  }
+]

@@ -189,53 +189,53 @@ Applications, requests, and payments start with empty arrays. Do not reset exist
 
 ### Phase 1 — Shared Foundation
 
-- [ ] Create the console project.
-- [ ] Create all ten class files using the submitted class diagram.
-- [ ] Agree on the exact properties, method signatures, and file paths before dividing the work.
-- [ ] Create stubs for the GovernmentSystem methods so each member can implement their assigned features.
+- [x] Create the console project.
+- [x] Create all ten class files using the submitted class diagram.
+- [x] Agree on the exact properties, method signatures, and file paths before dividing the work.
+- [x] Create stubs for the GovernmentSystem methods so each member can implement their assigned features.
 
 ### Phase 2 — JSON and Users
 
-- [ ] Implement `JsonStorage.Load<T>()`, `Save<T>()`, and `Initialize<T>()`.
-- [ ] Implement `User`, `Citizen`, and `Administrator`.
-- [ ] Implement `GetByName()`, `Save()`, `DeductBalance()`, `VerifyCredentials()`, and role-specific menus.
-- [ ] Test that saved citizen data survives a restart.
+- [x] Implement `JsonStorage.Load<T>()`, `Save<T>()`, and `Initialize<T>()`.
+- [x] Implement `User`, `Citizen`, and `Administrator`.
+- [x] Implement `GetByName()`, `Save()`, `DeductBalance()`, `VerifyCredentials()`, and role-specific menus.
+- [x] Test that saved citizen data survives a restart.
 
 ### Phase 3 — Documents and Applications
 
-- [ ] Implement `Document.GetAll()`, `GetById()`, and `Add()`.
-- [ ] Implement `Application.AddDocument()`, `RemoveDocument()`, and `GetDocuments()`.
-- [ ] Implement `RecalculateSubtotal()`, `GetByCitizen()`, `GetById()`, `Save()`, and `Delete()`.
-- [ ] Test adding and removing documents and recalculating the subtotal.
+- [x] Implement `Document.GetAll()`, `GetById()`, and `Add()`.
+- [x] Implement `Application.AddDocument()`, `RemoveDocument()`, and `GetDocuments()`.
+- [x] Implement `RecalculateSubtotal()`, `GetByCitizen()`, `GetById()`, `Save()`, and `Delete()`.
+- [x] Test adding and removing documents and recalculating the subtotal.
 
 ### Phase 4 — Requests and Payments
 
-- [ ] Implement the `ServiceRequest` constructor and initial pending status.
-- [ ] Implement `CalculateDiscount()`, `CalculateDeliveryFee()`, and `CalculateTotal()`.
-- [ ] Implement `MarkAsIssued()`, `GetAll()`, `GetPendingByCitizen()`, `GetPendingByNumber()`, and `Save()`.
-- [ ] Implement `Payment.GetAll()` and `Add()`.
+- [x] Implement the `ServiceRequest` constructor and initial pending status.
+- [x] Implement `CalculateDiscount()`, `CalculateDeliveryFee()`, and `CalculateTotal()`.
+- [x] Implement `MarkAsIssued()`, `GetAll()`, `GetPendingByCitizen()`, `GetPendingByNumber()`, and `Save()`.
+- [x] Implement `Payment.GetAll()` and `Add()`.
 
 ### Phase 5 — Console UI and System Management
 
-- [ ] Implement ConsoleUI input methods: `ReadChoice()`, `ReadString()`, `ReadDecimal()`, `SelectDocuments()`, `SelectDestination()`, `SelectCategory()`.
-- [ ] Implement ConsoleUI output methods: `DisplayMenu()`, `ShowMessage()`, `DisplayDocuments()`, `DisplayApplications()`, `DisplayRequests()`, `DisplayPayments()`.
-- [ ] Implement `GovernmentSystem.InitializeData()`, `Run()`, `Login()`, `Logout()`, and `RunUserMenu()`.
-- [ ] Implement `HandleCitizenChoice()` and `HandleAdministratorChoice()`.
+- [x] Implement ConsoleUI input methods: `ReadChoice()`, `ReadString()`, `ReadDecimal()`, `SelectDocuments()`, `SelectDestination()`, `SelectCategory()`.
+- [x] Implement ConsoleUI output methods: `DisplayMenu()`, `ShowMessage()`, `DisplayDocuments()`, `DisplayApplications()`, `DisplayRequests()`, `DisplayPayments()`.
+- [x] Implement `GovernmentSystem.InitializeData()`, `Run()`, `Login()`, `Logout()`, and `RunUserMenu()`.
+- [x] Implement `HandleCitizenChoice()` and `HandleAdministratorChoice()`.
 
 ### Phase 6 — Use-Case Methods
 
 | Done | Method in GovernmentSystem | Workflow |
 | --- | --- | --- |
-| [ ] | CreateApplication | Display documents, select IDs until 0, enter application ID, create application, calculate subtotal, save. |
-| [ ] | UpdateApplication | Display own applications, select application, choose add/remove, display eligible documents, update, recalculate, save. |
-| [ ] | ViewApplications | Retrieve and display the current citizen's applications. |
-| [ ] | SubmitServiceRequest | Select application, enter request number, select destination, calculate total, delete application, save pending request. |
-| [ ] | PayForServiceRequest | Display own pending requests, select request number, deduct and save balance, mark and save issued request, enter payment ID, save payment. |
-| [ ] | AddNewDocument | Enter document ID, name, category, and fee; create and save document. |
-| [ ] | ViewAllServiceRequests | Retrieve and display pending and issued requests. |
-| [ ] | ViewAllDocuments | Retrieve and display the complete catalogue. |
-| [ ] | ViewAllPayments | Retrieve and display payment records. |
-| [ ] | ViewFinancialReport | Calculate and display total digital-service discounts, delivery fees, and payments. |
+| [x] | CreateApplication | Display documents, select IDs until 0, enter application ID, create application, calculate subtotal, save. |
+| [x] | UpdateApplication | Display own applications, select application, choose add/remove, display eligible documents, update, recalculate, save. |
+| [x] | ViewApplications | Retrieve and display the current citizen's applications. |
+| [x] | SubmitServiceRequest | Select application, enter request number, select destination, calculate total, delete application, save pending request. |
+| [x] | PayForServiceRequest | Display own pending requests, select request number, deduct and save balance, mark and save issued request, enter payment ID, save payment. |
+| [x] | AddNewDocument | Enter document ID, name, category, and fee; create and save document. |
+| [x] | ViewAllServiceRequests | Retrieve and display pending and issued requests. |
+| [x] | ViewAllDocuments | Retrieve and display the complete catalogue. |
+| [x] | ViewAllPayments | Retrieve and display payment records. |
+| [x] | ViewFinancialReport | Calculate and display total digital-service discounts, delivery fees, and payments. |
 
 Add Document and Remove Document are the two branches of Update Application, not additional main-menu choices. For document categories use 1–5: Civil Status, Legal, Transport, Commercial, Educational. For destinations use 1–5 in the order listed above.
 
