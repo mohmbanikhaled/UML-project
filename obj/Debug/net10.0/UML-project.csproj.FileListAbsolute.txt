@@ -1,0 +1,15 @@
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.AssemblyInfoInputs.cache
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.AssemblyInfo.cs
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.sourcelink.json
+C:\Users\lenovo\Desktop\UML-project\bin\Debug\net10.0\UML-project.exe
+C:\Users\lenovo\Desktop\UML-project\bin\Debug\net10.0\UML-project.deps.json
+C:\Users\lenovo\Desktop\UML-project\bin\Debug\net10.0\UML-project.runtimeconfig.json
+C:\Users\lenovo\Desktop\UML-project\bin\Debug\net10.0\UML-project.dll
+C:\Users\lenovo\Desktop\UML-project\bin\Debug\net10.0\UML-project.pdb
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.dll
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\refint\UML-project.dll
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.pdb
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\UML-project.genruntimeconfig.cache
+C:\Users\lenovo\Desktop\UML-project\obj\Debug\net10.0\ref\UML-project.dll

@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "G1",
+    "name": "Birth Certificate",
+    "category": "Civil Status",
+    "fee": 2
+  },
+  {
+    "id": "G2",
+    "name": "Marriage Certificate",
+    "category": "Civil Status",
+    "fee": 3
+  },
+  {
+    "id": "G3",
+    "name": "Family Book Copy",
+    "category": "Civil Status",
+    "fee": 5
+  },
+  {
+    "id": "G4",
+    "name": "Good Conduct Certificate",
+    "category": "Legal",
+    "fee": 4
+  },
+  {
+    "id": "G5",
+    "name": "Driving License Renewal",
+    "category": "Transport",
+    "fee": 20
+  },
+  {
+    "id": "G6",
+    "name": "Vehicle Registration",
+    "category": "Transport",
+    "fee": 35
+  },
+  {
+    "id": "G7",
+    "name": "Business License Extract",
+    "category": "Commercial",
+    "fee": 12
+  },
+  {
+    "id": "G8",
+    "name": "Tax Clearance Certificate",
+    "category": "Commercial",
+    "fee": 8
+  }
+]

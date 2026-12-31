@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "name": "huda",
+    "password": "11",
+    "balance": 150
+  },
+  {
+    "name": "zaid",
+    "password": "22",
+    "balance": 90
+  },
+  {
+    "name": "salma",
+    "password": "33",
+    "balance": 200
+  },
+  {
+    "name": "majed",
+    "password": "44",
+    "balance": 120
+  }
+]
